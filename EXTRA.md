@@ -109,3 +109,36 @@ Other links:
 - [Doctor Fortran in “Think, Thank, Thunk”](https://stevelionel.com/drfortran/2009/09/02/doctor-fortran-in-think-thank-thunk/)
 - [Funarg problem](https://en.wikipedia.org/wiki/Funarg_problem)
 - [Support for Nested Functions (GCC)](https://gcc.gnu.org/onlinedocs/gccint/Trampolines.html)
+
+Numerical software using reverse communication interfaces:
+- MKL Iterative Solvers
+- Templates
+- ARPACK
+- ARPACK-NG
+- [ELSI]() ([paper](https://doi.org/10.1016/j.cpc.2020.107459))
+- [KONA](https://doi.org/10.2514/6.2016-1422)
+- [SEISCOPE](https://doi.org/10.1190/geo2015-0031.1)
+- [UNCMIN & REVMIN](https://doi.org/10.1145/6187.6192)
+- [trlib](https://doi.org/10.1080/10556788.2018.1449842)
+- [SONEST & CONEST](https://doi.org/10.1145/50063.214386)
+- [NAG Library ODE integrators](https://doi.org/10.1145/47917.47921)
+- [Algorithm 611](https://dl.acm.org/doi/pdf/10.1145/356056.356066)
+- [SPLIB](https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/9ec98253-a563-43f7-85a0-bd54b50b1ae0/content)
+- [FEAST](https://arxiv.org/abs/1203.4031)
+- [m1qn3](https://inria.hal.science/hal-04146287/document)
+- [QMRPACK](https://doi.org/10.1145/192115.192146)
+- [WORHP](https://www.math.uni-bremen.de/zetem/cms/media.php/262/report1110.pdf)
+- [SPARSKIT]()
+- [LSNNO](https://doi.org/10.1145/131766.131771)
+  * https://doi.org/10.1080/10556789408805558
+- [FILTRANE](https://doi.org/10.1145/1206040.1206043)
+- [NLAFET]()
+- [NL2SOL](https://dl.acm.org/doi/abs/10.1145/355958.355965)
+- [PCG](https://doi.org/10.1109/SHPCC.1994.296724)
+
+Other articles on "revcom":
+- [A Reverse Communication Interface for “Matrix-free” Preconditioned Iterative Solvers](https://doi.org/10.1007/978-94-011-3660-0_15)
+- [Communicating With the User in Numerical Routines. Part I](https://dl.acm.org/doi/pdf/10.1145/570892.570896)
+- [Software interfaces for integrated simulation applications](https://doi.org/10.1109/PCCC.1990.101706)
+- [On the design of optimization software](https://www.osti.gov/servlets/purl/5850940) (page 17-19)
+- [A Survey of Software for Sparse Eigenvalue Problems](https://www.researchgate.net/profile/Andres-Tomas-2/publication/250729342_A_Survey_of_Software_for_Sparse_Eigenvalue_Problems/links/54902d690cf214269f265cc7/A-Survey-of-Software-for-Sparse-Eigenvalue-Problems.pdf)
